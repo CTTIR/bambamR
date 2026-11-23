@@ -23,10 +23,11 @@ Alternatively, a MAF-like data.frame with \code{Hugo_Symbol},
 \code{Tumor_Sample_Barcode}, and \code{Variant_Classification} columns.}
 
 \item{genes}{Character vector. Specific genes to display. If \code{NULL},
-the top \code{n_genes} most frequently mutated genes are shown.}
+the top \code{n_genes} most frequently mutated genes are shown. Duplicated
+entries are shown once.}
 
 \item{n_genes}{Integer. Number of top mutated genes if \code{genes} is \code{NULL}.
-Default \code{20}.}
+Must be a positive whole number, or \code{Inf} for all genes. Default \code{20}.}
 
 \item{sort_by}{Character. How to sort samples: \code{"frequency"} (by number of
 mutated genes shown) or \code{"cluster"} (by co-occurrence clustering).
@@ -34,10 +35,13 @@ Default \code{"frequency"}.}
 
 \item{annotation_df}{A data.frame for sample annotations (bottom tracks).
 Rownames must be sample identifiers. Each column becomes an annotation
-track. Annotation tracks require \code{patchwork}.}
+track. Annotation tracks require \code{patchwork}. A warning is raised when
+no row name matches a sample, because the tracks are then omitted.}
 
 \item{mutation_colors}{Named character vector mapping mutation types to
-colors. If \code{NULL}, a default nature-style palette is used.}
+colours. If \code{NULL}, a default nature-style palette is used. Mutation
+types without an entry take the \code{"Other"} colour of this vector or, if it
+has none, a neutral grey.}
 
 \item{show_pct}{Logical. Show mutation percentage per gene on the right
 margin. Default \code{TRUE}.}
@@ -47,7 +51,7 @@ margin. Default \code{TRUE}.}
 
 \item{title}{Character or NULL. Plot title.}
 
-\item{border_color}{Character or NULL. Color of tile borders. Default
+\item{border_color}{Character or NULL. Colour of tile borders. Default
 \code{"white"}.}
 }
 \value{
@@ -61,8 +65,8 @@ across samples. Accepts either a simple \code{data.frame} with \code{sample},
 }
 \details{
 The oncoplot encodes the mutation landscape of a cohort as a tiled grid:
-columns = samples, rows = genes. Tiles are colored by mutation type.
-Multi-hit genes (multiple mutation types in one sample) are labeled
+columns = samples, rows = genes. Tiles are coloured by mutation type.
+Multi-hit genes (multiple mutation types in one sample) are labelled
 \code{"Multi_Hit"}.
 
 When \code{show_barplot = TRUE} and the \code{patchwork} package is available,
@@ -71,6 +75,14 @@ sample), main tile plot, and right barplot (mutated samples per gene).
 Without patchwork, the main tile plot is returned unless annotations were
 requested. Percentages use all samples represented in \code{data} before gene
 selection; samples with no recorded mutations cannot be inferred.
+
+The legend is placed below the plot in three columns so that it fits
+common device widths. When moving it, reset the layout as well. A plot
+with marginal barplots or annotation tracks is a patchwork composition, in
+which \code{&} applies a change to every panel:
+\code{p & ggplot2::theme(legend.position = "right") & ggplot2::guides(fill = ggplot2::guide_legend(ncol = 1))}. For a single
+ggplot (\code{show_barplot = FALSE} and no \code{annotation_df}), use \code{+} instead
+of \code{&}.
 }
 \examples{
 set.seed(42)

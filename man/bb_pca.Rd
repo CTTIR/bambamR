@@ -15,19 +15,21 @@ bb_pca(
 )
 }
 \arguments{
-\item{counts}{Numeric matrix. Normalized count matrix (genes x samples).}
+\item{counts}{Numeric matrix. Normalized count matrix (genes x samples).
+Log-transformed values, for example \code{log2(cpm + 1)}, usually separate
+samples better than untransformed counts.}
 
 \item{metadata}{A data.frame with sample information. Rownames must match
 column names of \code{counts}.}
 
-\item{color_by}{Character. Column name in \code{metadata} to use for coloring
+\item{color_by}{Character. Column name in \code{metadata} to use for colouring
 points.}
 
 \item{shape_by}{Character or NULL. Column name in \code{metadata} for point
 shapes.}
 
 \item{n_genes}{Integer. Number of top variable genes to use for PCA.
-Default \code{500}.}
+Must be a positive whole number, or \code{Inf} for all genes. Default \code{500}.}
 
 \item{label}{Logical. Whether to label sample points. Default \code{FALSE}.}
 

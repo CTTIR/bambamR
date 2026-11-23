@@ -1,7 +1,7 @@
 # bambamR <picture class="cttir-readme-logo"><source class="cttir-logo-dark-source" media="(prefers-color-scheme: dark)" srcset="man/figures/logo-with-name-dark.png" /><img src="man/figures/logo-with-name.png" align="right" alt="bambamR logo" width="120" height="139" /></picture>
 
 Version 0.2.0, prepared for CRAN submission. A published release DOI has
-not been verified; see [release status](MAINTENANCE.md).
+not been verified.
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml)
@@ -80,7 +80,6 @@ For the app, install `shiny` and optionally `bslib` and `DT`, then run
 `bambamR::bb_run_app(host = "127.0.0.1")`. Load the example data, select
 **Normalization only**, and run the analysis. External aligners, samtools,
 featureCounts and optional statistical engines are separate prerequisites.
-See [the maintenance record](MAINTENANCE.md) for tested versions and release gates.
 
 ## Bundled Example Datasets
 
@@ -231,9 +230,9 @@ All exported functions use the `bb_` prefix and return standard R objects
 
 ### Visualization (all return ggplot objects)
 - `bb_oncoplot()` -- publication-ready waterfall mutation plot
-- `bb_volcano()` -- volcano plot with auto-labeling
+- `bb_volcano()` -- volcano plot with auto-labelling
 - `bb_heatmap()` -- clustered heatmap of top genes
-- `bb_pca()` -- PCA with metadata coloring
+- `bb_pca()` -- PCA with metadata colouring
 - `bb_ma_plot()` -- MA plot (mean expression vs. fold change)
 
 ### Pipeline & Export
@@ -259,12 +258,12 @@ All exported functions use the `bb_` prefix and return standard R objects
 If you use bambamR in your research, please cite:
 
 ```
-Heller R, Witte H, Steinestel K (2026). bambamR: RNA-Seq Processing from
-FASTQ Files to Publication-Ready Plots. R package version 0.2.0.
+R. Heller, H. Witte and K. Steinestel (2026). bambamR: RNA-Seq Processing
+from FASTQ Files to Publication-Ready Plots. R package version 0.2.0.
 https://github.com/CTTIR/bambamR
 ```
 
-## License
+## Licence
 
 MIT
 
