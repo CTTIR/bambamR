@@ -35,7 +35,7 @@ writeLines(c("@r1", "ACGT", "+", "IIII"), tmp)
 qc <- bb_qc(fastq_path = tmp, use_fastqc = FALSE)
 summary(qc)
 #>                     file total_reads median_gc mapping_rate
-#> 1 file196915389e66.fastq           1       0.5           NA
+#> 1 file18c560588076.fastq           1       0.5           NA
 unlink(tmp)
 # }
 ```
