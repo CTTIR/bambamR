@@ -1,6 +1,6 @@
 ---
 title: "bambamR: End-to-End RNA-Seq Processing from FASTQ to Publication-Ready Plots"
-author: "Raban Heller, Hanno Witte, Konrad Steinestel"
+author: "Raban Heller"
 date: "`r Sys.Date()`"
 output: rmarkdown::html_vignette
 vignette: >
@@ -508,7 +508,7 @@ The app provides:
 
 If you use bambamR in your research, please cite:
 
-> Heller R, Witte H, Steinestel K (2026). *bambamR: End-to-End RNA-Seq
+> Heller R (2026). *bambamR: End-to-End RNA-Seq
 > Processing from FASTQ to Publication-Ready Plots.* R package version
 > 0.1.0. https://github.com/cttir/bambamR
 
