@@ -8,6 +8,14 @@ doi: 10.5281/zenodo.21889924
 authors:
 - family-names: Heller
   given-names: R.
+- family-names: Witte
+  given-names: Hanno
+- family-names: Steinestel
+  given-names: Konrad
+- family-names: Mauer
+  given-names: Ute
+- family-names: Tamal
+  given-names: Yasir Arafat
 repository-code: https://github.com/CTTIR/bambamR
 license: MIT
 identifiers:
