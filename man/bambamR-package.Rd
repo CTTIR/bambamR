@@ -25,10 +25,10 @@ Useful links:
 Authors:
 \itemize{
   \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
+  \item Yasir Arafat Tamal
+  \item Ute Mauer
   \item Hanno Witte
   \item Konrad Steinestel
-  \item Ute Mauer
-  \item Yasir Arafat Tamal
 }
 
 }

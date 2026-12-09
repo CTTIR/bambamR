@@ -250,18 +250,18 @@ All exported functions use the `bb_` prefix and return standard R objects
 
 ## Authors
 
-- **Raban Heller** (maintainer) - SingleCellLab
-- **Hanno Witte** - SingleCellLab
-- **Konrad Steinestel** - SingleCellLab
-- **Ute Mauer**
 - **Yasir Arafat Tamal**
+- **Ute Mauer**
+- **Hanno Witte** - SingleCellLab
+- **Raban Heller** (maintainer) - SingleCellLab
+- **Konrad Steinestel** - SingleCellLab
 
 ## Citation
 
 If you use bambamR in your research, please cite:
 
 ```
-R. Heller, H. Witte, K. Steinestel, U. Mauer and Y. Tamal (2026).
+Y. Tamal, U. Mauer, H. Witte, R. Heller and K. Steinestel (2026).
 bambamR: RNA-Seq Processing
 from FASTQ Files to Publication-Ready Plots. R package version 0.2.0.
 https://github.com/CTTIR/bambamR
