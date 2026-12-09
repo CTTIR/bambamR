@@ -62,6 +62,6 @@ qc
 #> bambamR QC Summary
 #> ==================
 #> Files analyzed: 1 
-#>   file1cdf501aa350.fastq: 2 reads
+#>   file1d6b5acaad63.fastq: 2 reads
 # }
 ```

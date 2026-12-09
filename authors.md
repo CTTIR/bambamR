@@ -3,8 +3,7 @@
 ## Authors
 
 - **R. Heller**. Author, maintainer, copyright holder.  
-  Ulm University; Technische Universität Berlin; Charité –
-  Universitätsmedizin Berlin
+  Ulm University
 
 ## Citation
 
