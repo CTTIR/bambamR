@@ -620,9 +620,9 @@ The app provides:
 
 If you use bambamR in your research, please cite:
 
-> Heller R, Witte H, Steinestel K (2026). *bambamR: End-to-End RNA-Seq
-> Processing from FASTQ to Publication-Ready Plots.* R package version
-> 0.1.0. <https://github.com/cttir/bambamR>
+> Heller R (2026). *bambamR: End-to-End RNA-Seq Processing from FASTQ to
+> Publication-Ready Plots.* R package version 0.1.0.
+> <https://github.com/cttir/bambamR>
 
 ## Session Info
 
@@ -655,7 +655,7 @@ sessionInfo()
 #> loaded via a namespace (and not attached):
 #>  [1] SummarizedExperiment_1.42.0 gtable_0.3.6               
 #>  [3] hwriter_1.3.2.1             xfun_0.63                  
-#>  [5] bslib_0.12.0                ggplot2_4.0.4              
+#>  [5] bslib_0.12.0                ggplot2_4.0.5              
 #>  [7] htmlwidgets_1.6.4           ggrepel_0.9.8              
 #>  [9] latticeExtra_0.6-31         Biobase_2.72.0             
 #> [11] lattice_0.23-1              vctrs_0.7.3                
@@ -663,7 +663,7 @@ sessionInfo()
 #> [15] generics_0.1.4              stats4_4.6.2               
 #> [17] parallel_4.6.2              tibble_3.3.1               
 #> [19] pkgconfig_2.0.3             Matrix_1.7-6               
-#> [21] RColorBrewer_1.1-3          S7_1.0.0                   
+#> [21] RColorBrewer_1.1-3          S7_1.0.1                   
 #> [23] desc_1.4.3                  S4Vectors_0.50.3           
 #> [25] cigarillo_1.2.1             lifecycle_1.0.5            
 #> [27] deldir_2.0-4                compiler_4.6.2             
@@ -693,5 +693,5 @@ sessionInfo()
 #> [75] glue_1.8.1                  BiocGenerics_0.58.1        
 #> [77] jsonlite_2.0.0              R6_2.6.1                   
 #> [79] MatrixGenerics_1.24.0       GenomicAlignments_1.48.0   
-#> [81] systemfonts_1.3.4           fs_2.1.0
+#> [81] systemfonts_1.3.5           fs_2.1.0
 ```

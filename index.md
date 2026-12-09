@@ -289,14 +289,12 @@ objects (data.frames, matrices, ggplot objects).
 ## Authors
 
 - **Raban Heller** (maintainer) - SingleCellLab
-- **Hanno Witte** - SingleCellLab
-- **Konrad Steinestel** - SingleCellLab
 
 ## Citation
 
 If you use bambamR in your research, please cite:
 
-    R. Heller, H. Witte and K. Steinestel (2026). bambamR: RNA-Seq Processing
+    R. Heller (2026). bambamR: RNA-Seq Processing
     from FASTQ Files to Publication-Ready Plots. R package version 0.2.0.
     https://github.com/CTTIR/bambamR
 
