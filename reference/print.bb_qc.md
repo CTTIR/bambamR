@@ -36,7 +36,7 @@ print(qc)
 #> bambamR QC Summary
 #> ==================
 #> Files analyzed: 1 
-#>   file18bf5eedd3e1.fastq: 1 reads
+#>   file192e325c83fc.fastq: 1 reads
 unlink(tmp)
 # }
 ```
