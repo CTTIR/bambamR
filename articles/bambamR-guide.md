@@ -658,7 +658,7 @@ sessionInfo()
 #>  [5] bslib_0.12.0                ggplot2_4.0.5              
 #>  [7] htmlwidgets_1.6.4           ggrepel_0.9.8              
 #>  [9] latticeExtra_0.6-31         Biobase_2.72.0             
-#> [11] lattice_0.23-1              vctrs_0.7.3                
+#> [11] lattice_0.23-1              vctrs_0.7.4                
 #> [13] tools_4.6.2                 bitops_1.1-0               
 #> [15] generics_0.1.4              stats4_4.6.2               
 #> [17] parallel_4.6.2              tibble_3.3.1               
@@ -673,7 +673,7 @@ sessionInfo()
 #> [35] htmltools_0.5.9             sass_0.5.0                 
 #> [37] yaml_2.3.12                 pillar_1.11.1              
 #> [39] pkgdown_2.2.1               crayon_1.5.3               
-#> [41] jquerylib_0.1.4             BiocParallel_1.46.0        
+#> [41] jquerylib_0.1.4             BiocParallel_1.48.0.1      
 #> [43] cachem_1.1.0                DelayedArray_0.38.2        
 #> [45] ShortRead_1.70.0            abind_1.4-8                
 #> [47] tidyselect_1.2.1            digest_0.6.39              
@@ -684,14 +684,14 @@ sessionInfo()
 #> [57] S4Arrays_1.12.1             withr_3.0.3                
 #> [59] scales_1.4.0                rmarkdown_2.32             
 #> [61] pwalign_1.8.0               XVector_0.52.0             
-#> [63] jpeg_0.1-11                 matrixStats_1.5.0          
+#> [63] jpeg_0.1-12                 matrixStats_1.6.0          
 #> [65] interp_1.1-6                otel_0.3.0                 
-#> [67] png_0.1-9                   ragg_1.5.2                 
+#> [67] png_0.1-9                   ragg_1.6.0                 
 #> [69] evaluate_1.0.5              knitr_1.52                 
 #> [71] GenomicRanges_1.64.0        IRanges_2.46.0             
 #> [73] rlang_1.3.0                 Rcpp_1.1.2                 
 #> [75] glue_1.8.1                  BiocGenerics_0.58.1        
 #> [77] jsonlite_2.0.0              R6_2.6.1                   
 #> [79] MatrixGenerics_1.24.0       GenomicAlignments_1.48.0   
-#> [81] systemfonts_1.3.5           fs_2.1.0
+#> [81] systemfonts_1.3.6           fs_2.1.0
 ```
