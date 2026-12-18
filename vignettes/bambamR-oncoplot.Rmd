@@ -34,7 +34,6 @@ resource_files:
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/bambamR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/bambamR/)
-[![CRAN status](https://www.r-pkg.org/badges/version/bambamR)](https://CRAN.R-project.org/package=bambamR)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/bambamR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/bambamR?branch=main)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/bambamR)](https://cran.r-project.org/package=bambamR)
 [![CRAN downloads total](https://cranlogs.r-pkg.org/badges/grand-total/bambamR)](https://cran.r-project.org/package=bambamR)
@@ -55,8 +54,8 @@ knitr::opts_chunk$set(
 ## Overview
 
 The `bb_oncoplot()` function creates publication-ready onco plots (waterfall
-plots) showing the mutation landscape across samples. It is built entirely
-with ggplot2 and returns a modifiable ggplot object.
+plots) showing the mutation landscape across samples. The plot is constructed
+entirely with ggplot2 and returned as a modifiable ggplot object.
 
 ```{r library}
 library(bambamR)
@@ -139,9 +138,9 @@ bb_oncoplot(mut_data, n_genes = 8, sort_by = "cluster")
 
 ## Customizing with ggplot2
 
-Since `bb_oncoplot()` returns a ggplot object, you can further customize.
-The legend is laid out in three columns for its default position below the
-plot; reset the layout when you move it:
+The ggplot object returned by `bb_oncoplot()` can be customised further. The
+legend is laid out in three columns for its default position below the plot;
+reset the layout when you move it:
 
 ```{r customize, fig.width=10, fig.height=6}
 #| fig.alt: "Oncoplot without marginal bar charts, titled Mutation Landscape, with a one-column legend moved to the right."

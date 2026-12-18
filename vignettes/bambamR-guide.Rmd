@@ -36,7 +36,6 @@ resource_files:
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/bambamR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/bambamR/)
-[![CRAN status](https://www.r-pkg.org/badges/version/bambamR)](https://CRAN.R-project.org/package=bambamR)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/bambamR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/bambamR?branch=main)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/bambamR)](https://cran.r-project.org/package=bambamR)
 [![CRAN downloads total](https://cranlogs.r-pkg.org/badges/grand-total/bambamR)](https://cran.r-project.org/package=bambamR)
@@ -60,9 +59,9 @@ knitr::opts_chunk$set(
 
 # Introduction
 
-**bambamR** is an R package for end-to-end RNA-seq analysis. It covers the
-full pipeline from raw FASTQ/BAM files through quality control, alignment,
-read counting, normalization, differential expression analysis, and
+**bambamR** is an R package for end-to-end RNA-seq analysis. The analysis
+proceeds from raw FASTQ/BAM files through quality control, alignment, read
+counting, normalization, differential expression analysis, and
 publication-ready visualizations including onco plots, volcano plots,
 heatmaps, PCA, and MA plots.
 
@@ -309,7 +308,8 @@ bb_oncoplot(mut$mutations, n_genes = 8,
 
 # FASTQ Import
 
-bambamR includes a small example FASTQ file (100 reads, 75 bp):
+A small FASTQ file is supplied with bambamR for demonstration (100 reads, 75
+bp):
 
 ```{r fastq-import}
 fq_path <- system.file("extdata", "example_reads.fastq",
@@ -356,9 +356,9 @@ design <- model.matrix(~ condition, data = metadata)
 de <- bb_limma_voom(counts, design)
 ```
 
-The standardized output ensures that `bb_volcano()`, `bb_ma_plot()`,
-`bb_heatmap()`, and `bb_export_csv()` work identically regardless of
-the DE method used.
+The output is standardized so that `bb_volcano()`, `bb_ma_plot()`,
+`bb_heatmap()` and `bb_export_csv()` operate identically irrespective of the
+DE method applied.
 
 # Export
 
@@ -409,8 +409,8 @@ result <- bb_pipeline(
 )
 ```
 
-The returned `bb_result` object bundles counts, metadata, DE results,
-and all generated plots:
+Counts, metadata, DE results and all generated plots are returned together in
+the `bb_result` object:
 
 ```{r pipeline-result, eval = FALSE}
 result$counts          # count matrix

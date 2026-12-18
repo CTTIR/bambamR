@@ -34,7 +34,6 @@ resource_files:
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/bambamR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/bambamR/)
-[![CRAN status](https://www.r-pkg.org/badges/version/bambamR)](https://CRAN.R-project.org/package=bambamR)
 [![Codecov test coverage](https://codecov.io/gh/CTTIR/bambamR/branch/main/graph/badge.svg)](https://app.codecov.io/gh/CTTIR/bambamR?branch=main)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/bambamR)](https://cran.r-project.org/package=bambamR)
 [![CRAN downloads total](https://cranlogs.r-pkg.org/badges/grand-total/bambamR)](https://cran.r-project.org/package=bambamR)
@@ -54,7 +53,7 @@ knitr::opts_chunk$set(
 
 ## Overview
 
-bambamR is an end-to-end RNA-seq analysis toolkit that takes you from raw
+bambamR provides an end-to-end workflow for RNA-seq analysis, from raw
 sequencing data (FASTQ/BAM) through alignment, counting, normalization,
 differential expression, and publication-ready visualizations.
 
@@ -65,8 +64,8 @@ It operates in two modes:
 - **Full mode** (+ Bioconductor): DESeq2/edgeR/limma DE analysis,
   TMM/RLE normalization, native BAM/FASTQ parsing via Rsamtools/ShortRead.
 
-This vignette walks through a complete analysis using only the bundled
-example data -- no external files required.
+The complete analysis is illustrated with the example data supplied with the
+package. No external files are required.
 
 ## Installation
 
@@ -135,8 +134,8 @@ tpm <- bb_normalize(counts, method = "tpm", gene_lengths = gene_lengths$length)
 head(tpm[, 1:3])
 ```
 
-With Bioconductor installed you can also use `"tmm"` (edgeR) or `"rle"`
-(DESeq2):
+If Bioconductor is installed, the additional options are `"tmm"` (edgeR) or
+`"rle"` (DESeq2):
 
 ```{r normalize-tmm, eval = requireNamespace("edgeR", quietly = TRUE)}
 tmm <- bb_normalize(counts, method = "tmm")
@@ -184,8 +183,8 @@ head(de_results[order(de_results$padj), ])
 
 ### Option B: Use Pre-computed DE Results (no Bioconductor!)
 
-bambamR bundles a realistic pre-computed DE result set so you can explore
-all downstream plots without installing Bioconductor:
+A realistic set of pre-computed DE results is supplied with bambamR. All
+subsequent plots can therefore be examined without installing Bioconductor:
 
 ```{r de-example}
 de_results <- bb_example_de()
@@ -348,8 +347,8 @@ DE failure stops the pipeline. For CRAN-only counts processing use
 `skip = "de"`. Annotation tracks in plots require `patchwork`.
 
 
-When you have real data (FASTQ files, a genome index, and a GTF
-annotation), run the entire pipeline with a single function:
+For real data (FASTQ files, a genome index and a GTF annotation), run the
+entire pipeline with a single function:
 
 ```{r pipeline, eval = FALSE}
 result <- bb_pipeline(
