@@ -99,7 +99,7 @@
 <div class="section level2">
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
-<p>bambamR is an end-to-end RNA-seq analysis toolkit that takes you from
+<p>bambamR provides an end-to-end workflow for RNA-seq analysis, from
 raw sequencing data (FASTQ/BAM) through alignment, counting,
 normalization, differential expression, and publication-ready
 visualizations.</p>
@@ -114,8 +114,8 @@ Bioconductor needed.</li>
 analysis, TMM/RLE normalization, native BAM/FASTQ parsing via
 Rsamtools/ShortRead.</li>
 </ul>
-<p>This vignette walks through a complete analysis using only the
-bundled example data – no external files required.</p>
+<p>The complete analysis is illustrated with the example data supplied
+with the package. No external files are required.</p>
 </div>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
@@ -203,8 +203,8 @@ simulated differential expression between conditions.</p>
 <span><span class="co">#&gt; BRAF    3353.235  3375.418  3553.223</span></span>
 <span><span class="co">#&gt; PIK3CA  1120.653  1120.729  1206.683</span></span>
 <span><span class="co">#&gt; PTEN    2325.557  2391.343  2588.289</span></span></code></pre></div>
-<p>With Bioconductor installed you can also use <code>"tmm"</code>
-(edgeR) or <code>"rle"</code> (DESeq2):</p>
+<p>If Bioconductor is installed, the additional options are
+<code>"tmm"</code> (edgeR) or <code>"rle"</code> (DESeq2):</p>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">tmm</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/bb_normalize.html">bb_normalize</a></span><span class="op">(</span><span class="va">counts</span>, method <span class="op">=</span> <span class="st">"tmm"</span><span class="op">)</span></span></code></pre></div>
 <hr>
@@ -260,8 +260,9 @@ simulated differential expression between conditions.</p>
 <div class="section level3">
 <h3 id="option-b-use-pre-computed-de-results-no-bioconductor">Option B: Use Pre-computed DE Results (no Bioconductor!)<a class="anchor" aria-label="anchor" href="#option-b-use-pre-computed-de-results-no-bioconductor"></a>
 </h3>
-<p>bambamR bundles a realistic pre-computed DE result set so you can
-explore all downstream plots without installing Bioconductor:</p>
+<p>A realistic set of pre-computed DE results is supplied with bambamR.
+All subsequent plots can therefore be examined without installing
+Bioconductor:</p>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">de_results</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/bb_example_de.html">bb_example_de</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">de_results</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/order.html" class="external-link">order</a></span><span class="op">(</span><span class="va">de_results</span><span class="op">$</span><span class="va">padj</span><span class="op">)</span>, <span class="op">]</span><span class="op">)</span></span>
@@ -449,8 +450,8 @@ Metadata must match all samples exactly; use a fresh output directory
 for every run. A requested DE failure stops the pipeline. For CRAN-only
 counts processing use <code>skip = "de"</code>. Annotation tracks in
 plots require <code>patchwork</code>.</p>
-<p>When you have real data (FASTQ files, a genome index, and a GTF
-annotation), run the entire pipeline with a single function:</p>
+<p>For real data (FASTQ files, a genome index and a GTF annotation), run
+the entire pipeline with a single function:</p>
 <div class="sourceCode" id="cb29"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">result</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/bb_pipeline.html">bb_pipeline</a></span><span class="op">(</span></span>
 <span>  fastq_dir    <span class="op">=</span> <span class="st">"raw_reads/"</span>,</span>

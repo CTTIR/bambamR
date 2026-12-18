@@ -20,8 +20,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 The
 [`bb_oncoplot()`](https://cttir.github.io/bambamR/reference/bb_oncoplot.md)
 function creates publication-ready onco plots (waterfall plots) showing
-the mutation landscape across samples. It is built entirely with ggplot2
-and returns a modifiable ggplot object.
+the mutation landscape across samples. The plot is constructed entirely
+with ggplot2 and returned as a modifiable ggplot object.
 
 ``` r
 
@@ -135,11 +135,10 @@ frequency.](bambamR-oncoplot_files/figure-html/sort-cluster-1.png)
 
 ## Customizing with ggplot2
 
-Since
+The ggplot object returned by
 [`bb_oncoplot()`](https://cttir.github.io/bambamR/reference/bb_oncoplot.md)
-returns a ggplot object, you can further customize. The legend is laid
-out in three columns for its default position below the plot; reset the
-layout when you move it:
+can be customised further. The legend is laid out in three columns for
+its default position below the plot; reset the layout when you move it:
 
 ``` r
 

@@ -103,8 +103,8 @@ Heller</h4>
 <h2 id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
 </h2>
 <p><strong>bambamR</strong> is an R package for end-to-end RNA-seq
-analysis. It covers the full pipeline from raw FASTQ/BAM files through
-quality control, alignment, read counting, normalization, differential
+analysis. The analysis proceeds from raw FASTQ/BAM files through quality
+control, alignment, read counting, normalization, differential
 expression analysis, and publication-ready visualizations including onco
 plots, volcano plots, heatmaps, PCA, and MA plots.</p>
 <div class="section level3">
@@ -475,7 +475,8 @@ Oncoplot with a custom colour palette.
 <div class="section level2">
 <h2 id="fastq-import">FASTQ Import<a class="anchor" aria-label="anchor" href="#fastq-import"></a>
 </h2>
-<p>bambamR includes a small example FASTQ file (100 reads, 75 bp):</p>
+<p>A small FASTQ file is supplied with bambamR for demonstration (100
+reads, 75 bp):</p>
 <div class="sourceCode" id="cb24"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">fq_path</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/system.file.html" class="external-link">system.file</a></span><span class="op">(</span><span class="st">"extdata"</span>, <span class="st">"example_reads.fastq"</span>,</span>
 <span>                       package <span class="op">=</span> <span class="st">"bambamR"</span><span class="op">)</span></span>
@@ -545,10 +546,10 @@ optionally <code>basemean</code>.</p>
 <span><span class="co"># limma-voom (requires limma + edgeR)</span></span>
 <span><span class="va">design</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/stats/model.matrix.html" class="external-link">model.matrix</a></span><span class="op">(</span><span class="op">~</span> <span class="va">condition</span>, data <span class="op">=</span> <span class="va">metadata</span><span class="op">)</span></span>
 <span><span class="va">de</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/bb_limma_voom.html">bb_limma_voom</a></span><span class="op">(</span><span class="va">counts</span>, <span class="va">design</span><span class="op">)</span></span></code></pre></div>
-<p>The standardized output ensures that <code><a href="../reference/bb_volcano.html">bb_volcano()</a></code>,
-<code><a href="../reference/bb_ma_plot.html">bb_ma_plot()</a></code>, <code><a href="../reference/bb_heatmap.html">bb_heatmap()</a></code>, and
-<code><a href="../reference/bb_export_csv.html">bb_export_csv()</a></code> work identically regardless of the DE
-method used.</p>
+<p>The output is standardized so that <code><a href="../reference/bb_volcano.html">bb_volcano()</a></code>,
+<code><a href="../reference/bb_ma_plot.html">bb_ma_plot()</a></code>, <code><a href="../reference/bb_heatmap.html">bb_heatmap()</a></code> and
+<code><a href="../reference/bb_export_csv.html">bb_export_csv()</a></code> operate identically irrespective of the DE
+method applied.</p>
 </div>
 <div class="section level2">
 <h2 id="export">Export<a class="anchor" aria-label="anchor" href="#export"></a>
@@ -595,8 +596,8 @@ end-to-end. It accepts entry at three stages:</p>
 <span>  sample_info  <span class="op">=</span> <span class="va">metadata</span>,</span>
 <span>  de_method    <span class="op">=</span> <span class="st">"edgeR"</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<p>The returned <code>bb_result</code> object bundles counts, metadata,
-DE results, and all generated plots:</p>
+<p>Counts, metadata, DE results and all generated plots are returned
+together in the <code>bb_result</code> object:</p>
 <div class="sourceCode" id="cb31"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">result</span><span class="op">$</span><span class="va">counts</span>          <span class="co"># count matrix</span></span>
 <span><span class="va">result</span><span class="op">$</span><span class="va">de_results</span>      <span class="co"># standardized DE data.frame</span></span>

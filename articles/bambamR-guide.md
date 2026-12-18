@@ -17,8 +17,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Introduction
 
-**bambamR** is an R package for end-to-end RNA-seq analysis. It covers
-the full pipeline from raw FASTQ/BAM files through quality control,
+**bambamR** is an R package for end-to-end RNA-seq analysis. The
+analysis proceeds from raw FASTQ/BAM files through quality control,
 alignment, read counting, normalization, differential expression
 analysis, and publication-ready visualizations including onco plots,
 volcano plots, heatmaps, PCA, and MA plots.
@@ -372,7 +372,8 @@ Oncoplot with a custom colour palette.
 
 ## FASTQ Import
 
-bambamR includes a small example FASTQ file (100 reads, 75 bp):
+A small FASTQ file is supplied with bambamR for demonstration (100
+reads, 75 bp):
 
 ``` r
 
@@ -456,13 +457,13 @@ design <- model.matrix(~ condition, data = metadata)
 de <- bb_limma_voom(counts, design)
 ```
 
-The standardized output ensures that
+The output is standardized so that
 [`bb_volcano()`](https://cttir.github.io/bambamR/reference/bb_volcano.md),
 [`bb_ma_plot()`](https://cttir.github.io/bambamR/reference/bb_ma_plot.md),
-[`bb_heatmap()`](https://cttir.github.io/bambamR/reference/bb_heatmap.md),
+[`bb_heatmap()`](https://cttir.github.io/bambamR/reference/bb_heatmap.md)
 and
 [`bb_export_csv()`](https://cttir.github.io/bambamR/reference/bb_export_csv.md)
-work identically regardless of the DE method used.
+operate identically irrespective of the DE method applied.
 
 ## Export
 
@@ -517,8 +518,8 @@ result <- bb_pipeline(
 )
 ```
 
-The returned `bb_result` object bundles counts, metadata, DE results,
-and all generated plots:
+Counts, metadata, DE results and all generated plots are returned
+together in the `bb_result` object:
 
 ``` r
 

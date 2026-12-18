@@ -15,9 +15,9 @@ MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.or
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 
-This tutorial walks through a complete RNA-seq analysis in under 5
-minutes using only bambamR’s built-in example data. **No Bioconductor
-packages are required.**
+A complete RNA-seq analysis is illustrated in under 5 minutes using only
+the example data supplied with bambamR. **No Bioconductor packages are
+required.**
 
 ## Load the Package
 
@@ -109,8 +109,8 @@ bb_export_csv(de, "my_results.csv")
 
 ## Done!
 
-In 7 steps you went from a count matrix to publication-ready PCA,
-volcano, MA, heatmap, and onco plots – all without Bioconductor.
+In 7 steps, publication-ready PCA, volcano, MA, heatmap and onco plots
+were obtained from the count matrix without Bioconductor.
 
 ### What’s next?
 

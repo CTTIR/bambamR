@@ -17,10 +17,9 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Overview
 
-bambamR is an end-to-end RNA-seq analysis toolkit that takes you from
-raw sequencing data (FASTQ/BAM) through alignment, counting,
-normalization, differential expression, and publication-ready
-visualizations.
+bambamR provides an end-to-end workflow for RNA-seq analysis, from raw
+sequencing data (FASTQ/BAM) through alignment, counting, normalization,
+differential expression, and publication-ready visualizations.
 
 It operates in two modes:
 
@@ -30,8 +29,8 @@ It operates in two modes:
   TMM/RLE normalization, native BAM/FASTQ parsing via
   Rsamtools/ShortRead.
 
-This vignette walks through a complete analysis using only the bundled
-example data – no external files required.
+The complete analysis is illustrated with the example data supplied with
+the package. No external files are required.
 
 ## Installation
 
@@ -141,8 +140,8 @@ head(tpm[, 1:3])
 #> PTEN    2325.557  2391.343  2588.289
 ```
 
-With Bioconductor installed you can also use `"tmm"` (edgeR) or `"rle"`
-(DESeq2):
+If Bioconductor is installed, the additional options are `"tmm"` (edgeR)
+or `"rle"` (DESeq2):
 
 ``` r
 
@@ -218,8 +217,9 @@ head(de_results[order(de_results$padj), ])
 
 ### Option B: Use Pre-computed DE Results (no Bioconductor!)
 
-bambamR bundles a realistic pre-computed DE result set so you can
-explore all downstream plots without installing Bioconductor:
+A realistic set of pre-computed DE results is supplied with bambamR. All
+subsequent plots can therefore be examined without installing
+Bioconductor:
 
 ``` r
 
@@ -477,8 +477,8 @@ run. A requested DE failure stops the pipeline. For CRAN-only counts
 processing use `skip = "de"`. Annotation tracks in plots require
 `patchwork`.
 
-When you have real data (FASTQ files, a genome index, and a GTF
-annotation), run the entire pipeline with a single function:
+For real data (FASTQ files, a genome index and a GTF annotation), run
+the entire pipeline with a single function:
 
 ``` r
 
