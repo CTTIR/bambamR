@@ -12,6 +12,8 @@ jobs:
   test-coverage:
     uses: CTTIR/.github/.github/workflows/test-coverage.yaml@main
     with:
+      # BiocParallel uses the Boost 1.87 interprocess interface.
+      extra-packages: "BH=url::https://cran.r-project.org/src/contrib/Archive/BH/BH_1.87.0-1.tar.gz"
       # Report-only for now. The shared workflow computes coverage with covr
       # and an explicit exit rather than delegating the gate to Codecov;
       # set a real floor once this package is re-baselined.

@@ -22,6 +22,7 @@ jobs:
             bioc::GenomicAlignments
             bioc::GenomicFeatures
             bioc::txdbmaker
+            BH=url::https://cran.r-project.org/src/contrib/Archive/BH/BH_1.87.0-1.tar.gz
             bioc::Rsamtools
             local::.
       - name: Install native tools

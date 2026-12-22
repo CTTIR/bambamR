@@ -14,6 +14,8 @@ jobs:
   R-CMD-check:
     uses: CTTIR/.github/.github/workflows/R-CMD-check.yaml@main
     with:
+      # BiocParallel uses the Boost 1.87 interprocess interface.
+      linux-stable-extra-packages: "BH=url::https://cran.r-project.org/src/contrib/Archive/BH/BH_1.87.0-1.tar.gz"
       # Suggests Bioconductor packages that pak cannot solve without the
       # Bioconductor repository declared.
       bioc-repository: true
