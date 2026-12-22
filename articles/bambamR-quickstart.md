@@ -2,6 +2,9 @@
 
 ![bambamR logo](figures/logo.svg)![bambamR logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889924` is reserved for `bambamR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/bambamR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/bambamR/)
 [![Codecov test

@@ -21,10 +21,12 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de>
+([ORCID](https://orcid.org/0000-0001-8006-9742)) (affiliation: Ulm
 University) \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm University)
-  \[copyright holder\]
+- R. Heller <raban.heller@uni-ulm.de>
+  ([ORCID](https://orcid.org/0000-0001-8006-9742)) (affiliation: Ulm
+  University) \[copyright holder\]

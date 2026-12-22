@@ -2,6 +2,9 @@
 
 ![bambamR logo](figures/logo.svg)![bambamR logo](figures/logo-dark.svg)
 
+The Zenodo DOI `10.5281/zenodo.21889924` is reserved for `bambamR` and
+will resolve after publication.
+
 [![R-CMD-check](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/CTTIR/bambamR/actions/workflows/R-CMD-check.yaml)
 [![pkgdown](https://github.com/CTTIR/bambamR/actions/workflows/pkgdown.yaml/badge.svg)](https://cttir.github.io/bambamR/)
 [![Codecov test
@@ -653,7 +656,7 @@ sessionInfo()
 #> 
 #> loaded via a namespace (and not attached):
 #>  [1] SummarizedExperiment_1.42.0 gtable_0.3.6               
-#>  [3] hwriter_1.3.2.1             xfun_0.63                  
+#>  [3] hwriter_1.3.2.1             xfun_0.64                  
 #>  [5] bslib_0.12.0                ggplot2_4.0.5              
 #>  [7] htmlwidgets_1.6.4           ggrepel_0.9.8              
 #>  [9] latticeExtra_0.6-31         Biobase_2.72.0             
@@ -672,7 +675,7 @@ sessionInfo()
 #> [35] htmltools_0.5.9             sass_0.5.0                 
 #> [37] yaml_2.3.12                 pillar_1.11.1              
 #> [39] pkgdown_2.2.1               crayon_1.5.3               
-#> [41] jquerylib_0.1.4             BiocParallel_1.48.0.1      
+#> [41] jquerylib_0.1.4             BiocParallel_1.46.0        
 #> [43] cachem_1.1.0                DelayedArray_0.38.2        
 #> [45] ShortRead_1.70.0            abind_1.4-8                
 #> [47] tidyselect_1.2.1            digest_0.6.39              
